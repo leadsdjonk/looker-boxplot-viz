@@ -1,0 +1,12 @@
+{
+  "label": "Boxplot Viz",
+  "category": "Custom",
+  "visualizations": [
+    {
+      "id": "boxplot",
+      "label": "Boxplot",
+      "main": "boxplot.js"
+    }
+  ]
+}
+
